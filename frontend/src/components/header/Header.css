@@ -1,0 +1,72 @@
+header {
+  background-color: #f8f9fa;
+}
+
+.navbar-brand .logo {
+  height: 40px;
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: #631414;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+/* Underline effect */
+.navbar-nav .nav-item .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  display: block;
+  margin-top: 5px;
+  right: 0;
+  background: #631414;
+  transition: width 0.4s ease;
+}
+
+.navbar-nav .nav-item .nav-link:hover::after {
+  width: 100%;
+  left: 0;
+  background-color: #631414;
+}
+
+/* Hover background and text color */
+.navbar-nav .nav-item .nav-link:hover {
+  color: #631414;
+  background-color: #e2e6ea;
+  border-radius: 5px;
+}
+
+/* Bold for main links */
+.navbar-nav .nav-item .nav-link.home,
+.navbar-nav .nav-item .nav-link.login,
+.navbar-nav .nav-item .nav-link.signup {
+  font-weight: bold;
+}
+
+/* Hover color fix for all three */
+.navbar-nav .nav-item .nav-link.home:hover,
+.navbar-nav .nav-item .nav-link.login:hover,
+.navbar-nav .nav-item .nav-link.signup:hover {
+  background-color: #631414;
+  color: #fff;
+}
+
+/* Arrow icon before text */
+.navbar-nav .nav-item .nav-link.home::before,
+.navbar-nav .nav-item .nav-link.login::before,
+.navbar-nav .nav-item .nav-link.signup::before {
+  content: '➡️';
+  margin-right: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Show arrow on hover */
+.navbar-nav .nav-item .nav-link.home:hover::before,
+.navbar-nav .nav-item .nav-link.login:hover::before,
+.navbar-nav .nav-item .nav-link.signup:hover::before {
+  opacity: 1;
+}
